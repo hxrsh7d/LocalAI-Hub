@@ -1,0 +1,33 @@
+# SHA-256 checksums of the pinned release assets downloaded by the setup scripts.
+# Format: <sha256>  <release-tag>  <asset-file-name>
+# Computed from the official GitHub release downloads. When you bump a pinned release,
+# regenerate the matching lines (e.g. `curl -L <asset-url> | sha256sum`) and review the change.
+8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6  b11418  cudart-llama-bin-win-cuda-12.4-x64.zip
+ff3af4ee8ed224da3990bb7634a1a65eb14ffcb95fdfdce1773fe0a055d52792  b11418  llama-b11418-bin-macos-arm64.tar.gz
+c7aeedcae8c003296e36c680589c23c609a6e9cc40e0e012a3e2c9df48d3df70  b11418  llama-b11418-bin-macos-x64.tar.gz
+b1b08cfdd51409347cd3d40c03b163f689a6ed3b6cb740adfa7624d8fac1329f  b11418  llama-b11418-bin-ubuntu-arm64.tar.gz
+daddebf5602ce3fbdfc8744200a7f81a7ead5b33278cb5065fc2df1a8013a86e  b11418  llama-b11418-bin-ubuntu-cuda-12.8-x64.tar.gz
+6258645b754f0085e19944ebbe4c7819d4239c3a1d8da5b206205087f78d8237  b11418  llama-b11418-bin-ubuntu-rocm-10.0-x64.tar.gz
+cb777ede271fc69144d21b3fe03066eca1f3f023ee9a89e7e7a8c1f9c953d2c9  b11418  llama-b11418-bin-ubuntu-sycl-fp16-x64.tar.gz
+67b2be8612c99cff79eb80e01693cf933c5520332cc0771c9d3a29fec2807ca7  b11418  llama-b11418-bin-ubuntu-sycl-fp32-x64.tar.gz
+8876383d896ccb73908a2bb6a6f344e1c934f74bf886add7996948b211175ede  b11418  llama-b11418-bin-ubuntu-vulkan-arm64.tar.gz
+559ce9bbddd74f2cf99d81a24fc3746b26765e82391fa2d60751a12abc02fd71  b11418  llama-b11418-bin-ubuntu-vulkan-x64.tar.gz
+828f21de3c50f47bf7af0a667f535a486360000fc2f592de40936f1278c1e6d4  b11418  llama-b11418-bin-ubuntu-x64.tar.gz
+19e10fed024c3c173e67141dcaf8fd595264d6e626d7b11f959a79df96a1fe03  b11418  llama-b11418-bin-win-cpu-x64.zip
+fc6df285aaeabb0d70ed87cad763d0bae0c1d1242bcc9f8dec1f4caf09f84de0  b11418  llama-b11418-bin-win-cuda-12.4-x64.zip
+14e6c34ae11c45e508bff5fba8c070d9c9b5ffdc98e6bb9e717666e5b721b0a3  b11418  llama-b11418-bin-win-rocm-10.0-x64.zip
+1cdb23a01b80910449ea8fefd33848f13a0d6ec1eac0453e685ac1f8052f08dc  b11418  llama-b11418-bin-win-sycl-x64.zip
+645ca54610294ba3c8db94a110afe71bdafdf4ecab5b18c50fbd7fdfbda94ed8  b11418  llama-b11418-bin-win-vulkan-x64.zip
+e0b66cd551ff6f2a28fabe3c6e89691eea037bb76833493abb9a71ca788994b3  v1.9.1  whisper-bin-ubuntu-arm64.tar.gz
+f3bf3b4369a99b54665b0f19b88483b30de27f25963b0414235dea03198515c5  v1.9.1  whisper-bin-ubuntu-x64.tar.gz
+7d8be46ecd31828e1eb7a2ecdd0d6b314feafd82163038ab6092594b0a063539  v1.9.1  whisper-bin-x64.zip
+13097a3885732bc8c0571f0c3d22d4d133acdb76f7a7ba16d491b0f4f04d2db5  v0.1.0  sd-server-x86_64-unknown-linux-gnu-cuda
+1409e5d285c874aef362824adb5f28f9c5a68d1a65a1333c093eb81bafb70a44  v0.1.0  sd-x86_64-unknown-linux-gnu-cuda
+f6ce49cb17a2b81cf0fd5b2a1a54ba7a2cb24f932ecc54a0eac3f2e5b291a627  master-685-19bdfe2  sd-master-19bdfe2-bin-Darwin-macOS-15.7.7-arm64.zip
+71825db98299be2f1be78a8f141b2470e9c16f46a769738166e22a2878ff8487  master-685-19bdfe2  sd-master-19bdfe2-bin-Linux-Ubuntu-24.04-x86_64-rocm-7.13.0.zip
+721e2d12106889c381d6d015e90debc5b209f2ca92b37c9a4bd53778ad599cf2  master-685-19bdfe2  sd-master-19bdfe2-bin-Linux-Ubuntu-24.04-x86_64-vulkan.zip
+179759f4d1d181c85e1cc71739345328e7a747d960b8f6edde028daec96ea5c1  master-685-19bdfe2  sd-master-19bdfe2-bin-Linux-Ubuntu-24.04-x86_64.zip
+7a0c0a9c3f5a23079174e6f18965177077faeaa7745fcf03c1fc81ae995c14be  master-685-19bdfe2  sd-master-19bdfe2-bin-win-vulkan-x64.zip
+fe20366827d357c00797eebb58244dddab7fd9a348d70090c3871004c320f38d  master-782-b290693  cudart-sd-bin-win-cu12-x64.zip
+38da3539d3af6918f4c218fd198ac6e26cd71249e54feb3a491d184d3ca94ea0  master-782-b290693  sd-master-b290693-bin-win-cpu-x64.zip
+bc7aa2f6d471b324bfbc76f108a5cb3b76de29cb892d12609647e11b041f8a02  master-782-b290693  sd-master-b290693-bin-win-cuda12-x64.zip

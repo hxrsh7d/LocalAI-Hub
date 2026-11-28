@@ -1,0 +1,37 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/frontend/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: app/frontend
+        run: npm ci
+      - name: Syntax checks
+        run: |
+          node --check scripts/server/serve.cjs
+          node --check scripts/server/security.cjs
+          for f in scripts/search/*.js; do node --check "$f"; done
+          for f in linux.sh mac.sh scripts/setup/*.sh scripts/reset/*.sh scripts/build/*.sh; do bash -n "$f"; done
+          python3 -m py_compile scripts/setup/extract_tar.py scripts/workers/*.py
+      - name: Tests
+        working-directory: app/frontend
+        run: npm test
+      - name: Production dependency audit
+        run: npm audit --omit=dev
+      - name: Build frontend
+        working-directory: app/frontend
+        run: npm run build

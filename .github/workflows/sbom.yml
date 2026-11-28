@@ -1,0 +1,19 @@
+name: SBOM
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+jobs:
+  sbom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Generate CycloneDX SBOM
+        working-directory: app/frontend
+        run: npx --yes @cyclonedx/cyclonedx-npm --output-file ../../localai-hub-sbom.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: localai-hub-sbom
+          path: localai-hub-sbom.json
